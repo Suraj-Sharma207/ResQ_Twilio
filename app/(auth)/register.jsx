@@ -25,7 +25,7 @@ export default function Register() {
 
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>Create Account 🚀</Text>
+      <Text style={styles.title}>Create Account </Text>
 
       <TextInput
         placeholder="Email"
@@ -36,6 +36,13 @@ export default function Register() {
 
       <TextInput
         placeholder="Password"
+        value={password}
+        onChangeText={setPassword}
+        secureTextEntry
+        style={styles.input}
+      />
+      <TextInput
+        placeholder="Confirm Password"
         value={password}
         onChangeText={setPassword}
         secureTextEntry
